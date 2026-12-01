@@ -22,7 +22,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      - uses: renovatebot/github-action@v47.0.0
+      - uses: renovatebot/github-action@v48.0.1
         with:
           token: ${{ secrets.GH_TOKEN }}
         env:
