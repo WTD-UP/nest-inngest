@@ -11,7 +11,7 @@ workflows:
         - 'googleapis/release-please-action@v5.0.0'
         - 'jdx/mise-action@v5.4.0'
     '.github/workflows/renovate.yml':
-        - 'renovatebot/github-action@v47.0.0'
+        - 'renovatebot/github-action@v48.0.1'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -28,8 +28,8 @@ dependencies:
         commit: 'sha1-3277a0f272901982804abc53abd93520db809be4'
         owner_id: 216188
         repo_id: 738284564
-    'renovatebot/github-action@v47.0.0':
-        ref: 'v47.0.0'
-        commit: 'sha1-7b402fe76b7bc4273576663a09be2f0f85266e2f'
+    'renovatebot/github-action@v48.0.1':
+        ref: 'v48.0.1'
+        commit: 'sha1-6ade2f452bcca36cb9f578a9ca21cb1f16894fa5'
         owner_id: 38656520
         repo_id: 252754603
