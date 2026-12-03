@@ -32,11 +32,11 @@
     "@golevelup/nestjs-discovery": "^7.1.0"
   },
   "devDependencies": {
-    "@nestjs/common": "12.6.2",
-    "@nestjs/core": "12.6.2",
+    "@nestjs/common": "12.6.3",
+    "@nestjs/core": "12.6.3",
     "@swc/core": "1.16.22",
     "@trivago/prettier-plugin-sort-imports": "6.0.3",
-    "@types/node": "26.6.10",
+    "@types/node": "26.6.11",
     "@vitest/ui": "5.1.2",
     "inngest": "4.27.0",
     "prettier": "3.10.1",
