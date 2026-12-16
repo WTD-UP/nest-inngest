@@ -35,7 +35,7 @@
     "@nestjs/common": "12.6.3",
     "@nestjs/core": "12.6.3",
     "@swc/core": "1.16.30",
-    "@trivago/prettier-plugin-sort-imports": "6.1.0",
+    "@trivago/prettier-plugin-sort-imports": "6.1.2",
     "@types/node": "26.6.11",
     "@vitest/ui": "5.1.2",
     "inngest": "4.27.0",
