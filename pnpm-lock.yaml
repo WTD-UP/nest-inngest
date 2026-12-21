@@ -25,7 +25,7 @@ importers:
         version: 1.16.30
       '@trivago/prettier-plugin-sort-imports':
         specifier: 6.1.2
-        version: 6.1.2(prettier@3.10.2)
+        version: 6.1.2(prettier@3.10.3)
       '@types/node':
         specifier: 26.6.12
         version: 26.6.12
@@ -36,8 +36,8 @@ importers:
         specifier: 4.27.0
         version: 4.27.0(@opentelemetry/core@3.0.0(@opentelemetry/api@1.10.0))(typescript@7.0.2)(zod@4.6.7)
       prettier:
-        specifier: 3.10.2
-        version: 3.10.2
+        specifier: 3.10.3
+        version: 3.10.3
       reflect-metadata:
         specifier: 0.2.2
         version: 0.2.2
@@ -2035,8 +2035,8 @@ packages:
     resolution: {integrity: sha512-9ZhXKM/rw350N1ovuWHbGxnGh/SNJ4cnxHiM0rxE4VN41wsg8P8zWn9hv/buK00RP4WvlOyr/RBDiptyxVbkZQ==}
     engines: {node: '>=0.10.0'}
 
-  prettier@3.10.2:
-    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
+  prettier@3.10.3:
+    resolution: {integrity: sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -3529,7 +3529,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@trivago/prettier-plugin-sort-imports@6.1.2(prettier@3.10.2)':
+  '@trivago/prettier-plugin-sort-imports@6.1.2(prettier@3.10.3)':
     dependencies:
       '@babel/generator': 7.29.8
       '@babel/parser': 7.29.9
@@ -3537,7 +3537,7 @@ snapshots:
       javascript-natural-sort: 0.7.1
       minimatch: 11.0.10
       parse-imports-exports: 0.2.4
-      prettier: 3.10.2
+      prettier: 3.10.3
 
   '@types/aws-lambda@8.10.164': {}
 
@@ -4177,7 +4177,7 @@ snapshots:
     dependencies:
       xtend: 4.0.2
 
-  prettier@3.10.2: {}
+  prettier@3.10.3: {}
 
   protobufjs@7.6.6:
     dependencies:
